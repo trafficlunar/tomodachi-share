@@ -6,6 +6,8 @@ import { nodePolyfills } from "vite-plugin-node-polyfills";
 // https://vite.dev/config/
 export default defineConfig(({ command }) => ({
 	plugins: [react(), tailwindcss(), nodePolyfills()],
+	optimizeDeps: { exclude: ["sharp"] },
+	build: { rollupOptions: { external: ["sharp"] } },
 	resolve: {
 		alias:
 			command === "build"

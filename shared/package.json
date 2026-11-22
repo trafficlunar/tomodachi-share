@@ -6,9 +6,9 @@
 		"bit-buffer": "^0.3.0",
 		"charinfo-ex": "^0.0.5",
 		"fzstd": "^0.1.1",
-		"sharp": "^0.34.5",
+		"sharp": "^0.35.5",
 		"sjcl-with-all": "1.0.8",
-		"zod": "^4.5.4"
+		"zod": "^4.6.7"
 	},
 	"exports": {
 		".": "./src/index.ts",
@@ -17,7 +17,7 @@
 	},
 	"types": "./src/index.ts",
 	"devDependencies": {
-		"@types/node": "^26.4.0",
+		"@types/node": "^26.6.6",
 		"@types/sjcl": "^1.0.34",
 		"vite-plugin-node-polyfills": "^0.28.0"
 	}

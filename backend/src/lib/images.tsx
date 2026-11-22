@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 
 import fs from "fs/promises";
 import path from "path";
-import sharp from "sharp";
+import sharp, { type Metadata } from "sharp";
 import { fileTypeFromBuffer } from "file-type";
 
 import satori, { Font } from "satori";
@@ -32,7 +32,7 @@ export async function validateImage(file: File): Promise<{ valid: boolean; error
 		if (!fileType || !ALLOWED_MIME_TYPES.includes(fileType.mime))
 			return { valid: false, error: "Invalid image file type. Only .jpeg, .png, .gif, and .webp are allowed" };
 
-		let metadata: sharp.Metadata;
+		let metadata: Metadata;
 		try {
 			metadata = await sharp(buffer).metadata();
 		} catch {
