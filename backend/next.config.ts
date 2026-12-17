@@ -5,7 +5,9 @@ const nextConfig: NextConfig = {
 	serverExternalPackages: ["harfbuzzjs"],
 	experimental: {
 		useTypeScriptCli: true,
+		agentUpgrade: false
 	},
+	agentRules: false,
 	async headers() {
 		return [
 			{
